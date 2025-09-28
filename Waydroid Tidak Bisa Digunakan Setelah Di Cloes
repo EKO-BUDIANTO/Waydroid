@@ -1,4 +1,5 @@
 JIka Waydroid weston Tidak Bisa Di gunakaN setelah di close , matikan service dengan cara
 #waydroid session stop
 dan jalan kembali dengan perintah
+#waydroid show-full-ui (di terminal waton)
 #waydroid session start
